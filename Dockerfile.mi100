@@ -15,7 +15,7 @@ ARG ROCM_WHEELS_VERSION=10.1.0
 # v<upstream version>+mi100opt.v<fork release>: vLLM takes its version from the nearest v* tag, so the image reports
 # 0.35.0+mi100opt.v1.1.0 (plus a ROCm suffix). A tag like v0.35.0-mi100opt-v1.1.0 cannot be parsed and fails the build.
 ARG VLLM_REPO=https://github.com/ekatralis/vllm.git
-ARG VLLM_REF=mi100-qwen38-v0.35
+ARG VLLM_REF=v0.35.0+mi100opt.v1.1.0
 # 1 = build the Rust frontend (vllm-rs) and fail if it does not compile; 0 = skip it.
 ARG BUILD_RUST_FRONTEND=1
 # Parallel compile jobs for the HIP extensions
